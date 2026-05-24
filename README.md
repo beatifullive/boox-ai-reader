@@ -1,0 +1,2 @@
+# boox-ai-reader
+epub
